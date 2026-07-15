@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "ECG Heartbeat Classification Using Deep Learning"
+type: software
+authors:
+  - family-names: Sellaouti
+    given-names: Yasmine
+  - family-names: Belghith
+    given-names: Yesmine
+version: 1.0.0
+date-released: 2026-07-15
+license: MIT
+keywords:
+  - ECG
+  - heartbeat classification
+  - deep learning
+  - convolutional neural network
+  - PyTorch

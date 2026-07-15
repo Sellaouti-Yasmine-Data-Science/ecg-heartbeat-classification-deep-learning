@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecg-heartbeat-classification"
+version = "1.0.0"
+description = "ECG heartbeat classification with Perceptron, MLP, 1D CNN and LSTM models."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Yasmine Sellaouti" },
+  { name = "Yesmine Belghith" }
+]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+  "scikit-learn>=1.3",
+  "torch>=2.1",
+  "jupyter>=1.0",
+  "ipykernel>=6.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "ruff>=0.4"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
